@@ -14,12 +14,10 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 - [Necesidades detectadas e como suplilas](./Necesidades)
 
 ### 🛠 Organización interna
-- [Como nos organizamos](./Organizacion)
-- [Reunións e grupos de traballo](./Reunions)
+- [Como nos organizamos: Reunións e grupos de traballo](./Organizacion)
 
 ### 📝 Documentos e dinámicas
 - [Actas de reunións](./Actas)
-- [Dinámicas colectivas](./Dinamicas)
 - [Código de conduta](./Codigo-de-conduta)
 
 ### 🧰 Recursos útiles
