@@ -34,3 +34,7 @@ Cada grupo pode organizarse como precise, sempre con transparencia e espíritu c
 - Esta **wiki** funciona como repositorio vivo da información compartida.
 - A web recollerá os contidos públicos e visibles.
 - Ainda esta por ver onde queremos ter presenza.
+
+## Outras comunidades 
+
+Hai outras comunidades de mulleres que das que nos encantaría aprender de cómo organizarnos e facer que isto funcione. 
