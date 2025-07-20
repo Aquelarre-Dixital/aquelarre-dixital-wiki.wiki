@@ -74,6 +74,7 @@ A pesar de ser un problema claramente estructural, cómo nos podemos defender na
 - 📢 **Desmontar o “síndrome da impostora”**, deixando de velo como unha falla individual e poñendo o foco na súa orixe estrutural.
 - ♻️ **Facernos conscientes colectivamente das cargas invisibles**.
 - 🗣️ **Revalorizar todo o que sostemos en silencio**: Rotando o traballo que se nos da por defecto, por exemplo.
+- 🎉 **Crear tamén espazos de ocio e encontro informal**: Para fortalecer os vínculos, descansar e consolidar a unión do grupo fóra da lóxica produtivista.
 
 **📍 Onde xurdiu esta necesidade?**
 
