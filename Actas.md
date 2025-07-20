@@ -2,20 +2,24 @@
 
 ## 19/07/2025
 
-📅 29/07/2025 · 📍 Xalo · 🤝 Presencial
-
+**_📅 29/07/2025 · 📍 Xalo · 🤝 Presencial_**
 
 - Obxectivo: Definir quen somos, que necesitamos e como organizarnos.
 - Definir identidade e valores (queda plasmado na wiki)
-- Definir necesidades 
-	•	Necesidades clave: Mentoría horizontal, orientación laboral, formación accesible, saúde mental, visibilidade con apoio.
-	•	Organización:
-	•	Reunións mensuais e trimestrais.
-	•	Grupos por áreas.
-	•	Comunicación en Discord, documentación na wiki.
-	•	Primeiros pasos:
-	•	Código de conduta.
-	•	Enquisa interna.
-	•	Árbore de capacidades.
-	•	Buscar apoio legal.
+- Definir necesidades (queda plasmado na wiki, queremos recabar info no grupo de telegram tamen)
+- Cómo nos organizamos? (Plasmado na wiki)
+
+Todo esto esta aberto a cambios e a melloras, hai que presentarllo o grupo.
+
+_**Accionables**_
+- 📌 Crear esta wiki como espazo vivo e compartido.
+- 📋 Lanzar enquisa interna sobre necesidades, intereses e graos de implicación.
+- 🧭 Deseñar unha árbore de capacidades colaborativa.
+- 🛡️ Traballar nun código de conduta (online e presencial).
+- 🛡️ Traballar na web.
+- ⚖️ Buscar apoio legal ou asesoramento externo.
+- 🗂️ Comezar a identificar temas para grupos de traballo (formación, coidados, visibilidade, legal, etc).
+
+
+
 
