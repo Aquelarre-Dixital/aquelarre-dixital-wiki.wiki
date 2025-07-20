@@ -1,0 +1,52 @@
+# 🛡️ Código de Conduta de Aquelarre Dixital
+
+## 🌿 Por que un código?
+
+Porque queremos que Aquelarre Dixital sexa un **espazo seguro, sostible e coidado** para todas as que participamos. Este código axúdanos a construílo de forma consciente, colectiva e con criterios claros. Non está feito para controlar, senón para **protexer, acompañar e nomear límites**.
+
+---
+
+## 💜 Compromisos básicos
+
+Quen participa en Aquelarre Dixital comprométese a:
+
+- Tratar ás demais con **respecto, escoita activa e empatía**.
+- Cuidar a diversidade e a pluralidade de voces, experiencias e orixes.
+- Empregar unha **linguaxe coidada, inclusiva e accesible**.
+- Evitar calquera tipo de **discriminación, agresión, paternalismo ou acoso**.
+- Recoñecer que todas temos dereito a aprender, equivocarnos, e expresarnos sen ser xuizadas.
+- Coidar dos espazos: **respectar os tempos, as dinámicas e os acordos colectivos**.
+
+---
+
+## ⚠️ Comportamentos que non toleramos
+
+- Comentarios ou actitudes **sexistas, racistas, lgtbifóbicas, capacitistas, clasistas ou gordófobas**.
+- Interrupcións constantes, tomas de palabra abusivas ou deslexitimación doutras compañeiras.
+- Violencia simbólica, desprezos, sarcasmo agresivo ou silencios impositivos.
+- Compartir información sensible sen consentimento.
+- Usar os espazos para fins competitivos ou alleos aos valores do grupo.
+
+---
+
+## 🧘‍♀️ En caso de conflito
+
+Sabemos que poden xurdir conflitos, desacordos ou situacións incómodas. Queremos resolvelas desde:
+
+- A **escóita activa** e a empatía.
+- O **coidado mutuo**, evitando culpabilizacións ou exposicións públicas innecesarias.
+- A posibilidade de pedir apoio a **algunha compañeira ou grupo de coidados** se a situación o require.
+
+Non sempre saberemos como actuar, pero **queremos comprometernos a facelo desde a responsabilidade compartida**.
+
+---
+
+## 🧙‍♀️ Espazos seguros, non neutros
+
+Aquelarre Dixital é un espazo **seguro pero non neutro**: posicionámonos claramente a favor do feminismo, da xustiza social, da tecnoloxía coidada e da transformación colectiva.
+
+Iso significa que **non todo cabe**, e que **priorizamos a protección das que máis o precisan por enriba do confort de quen perpetúa violencias**.
+
+## 📣 Este código está vivo
+
+Este documento **non é pechado nin perfecto**. Está aberto a revisións e achegas, e pode evolucionar co tempo e coa experiencia da comunidade.
