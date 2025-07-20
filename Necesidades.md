@@ -79,8 +79,6 @@ A pesar de ser un problema claramente estructural, cómo nos podemos defender na
 
 Na primeira reunión presencial en Xalo (19-07-25).
 
----
-
 ## 🎤 Visibilización acompañada
 
 **🧩 Explicacion da necesidade**
