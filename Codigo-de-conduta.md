@@ -15,6 +15,7 @@ Quen participa en Aquelarre Dixital comprométese a:
 - Evitar calquera tipo de **discriminación, agresión, paternalismo ou acoso**.
 - Recoñecer que todas temos dereito a aprender, equivocarnos, e expresarnos sen ser xuizadas.
 - Coidar dos espazos: **respectar os tempos, as dinámicas e os acordos colectivos**.
+- Coidar a privacidade: Non se comparte fóra do grupo o que se diga en espazos seguros sen consentimento explícito.
 
 
 ## ⚠️ Comportamentos que non toleramos
