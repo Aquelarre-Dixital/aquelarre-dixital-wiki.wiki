@@ -4,7 +4,6 @@
 
 Porque queremos que Aquelarre Dixital sexa un **espazo seguro, sostible e coidado** para todas as que participamos. Este código axúdanos a construílo de forma consciente, colectiva e con criterios claros. Non está feito para controlar, senón para **protexer, acompañar e nomear límites**.
 
----
 
 ## 💜 Compromisos básicos
 
@@ -17,7 +16,6 @@ Quen participa en Aquelarre Dixital comprométese a:
 - Recoñecer que todas temos dereito a aprender, equivocarnos, e expresarnos sen ser xuizadas.
 - Coidar dos espazos: **respectar os tempos, as dinámicas e os acordos colectivos**.
 
----
 
 ## ⚠️ Comportamentos que non toleramos
 
@@ -27,7 +25,6 @@ Quen participa en Aquelarre Dixital comprométese a:
 - Compartir información sensible sen consentimento.
 - Usar os espazos para fins competitivos ou alleos aos valores do grupo.
 
----
 
 ## 🧘‍♀️ En caso de conflito
 
@@ -38,8 +35,6 @@ Sabemos que poden xurdir conflitos, desacordos ou situacións incómodas. Querem
 - A posibilidade de pedir apoio a **algunha compañeira ou grupo de coidados** se a situación o require.
 
 Non sempre saberemos como actuar, pero **queremos comprometernos a facelo desde a responsabilidade compartida**.
-
----
 
 ## 🧙‍♀️ Espazos seguros, non neutros
 
