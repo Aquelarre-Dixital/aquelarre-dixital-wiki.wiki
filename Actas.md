@@ -16,7 +16,7 @@ _**Accionables**_
 - 📋 Lanzar enquisa interna sobre necesidades, intereses e graos de implicación.
 - 🧭 Deseñar unha árbore de capacidades colaborativa.
 - 🛡️ Traballar nun código de conduta (online e presencial).
-- 🛡️ Traballar na web de astro (é outro repo).
+- 🛡️ Traballar na web de astro (https://github.com/Aquelarre-Dixital/website).
   - Dar visibilidade as integrantes da comunidade que queiram a traves da faxina web.
 - ⚖️ Buscar apoio legal ou asesoramento externo.
 - 🗂️ Comezar a identificar temas para grupos de traballo (formación, coidados, visibilidade, legal, etc).
