@@ -88,7 +88,7 @@ Moitas de nós temos experiencias, ideas ou coñecementos que queremos compartir
 
 💡**Como nos gustaría suplila?**
 
-- 🗣️ Dar visibilidad a las integrantes de la comunidad que quieran a traves de la web.
+- 🗣️ Dar visibilidade as integrantes da comunidade que queiram a traves da páxina web.
 - 🤝 **Apoio directo a poñentes e facilitadoras**: ensaios, feedback construtivo e rede de presenza e ánimo nos eventos.
 - 🌟 **Promover referentes internos**: recoñecer as compañeiras que falan, que ensinan ou que sosteñen saberes, e visibilizalas dentro e fóra da comunidade.
 - 🗣️ **Despatriarcalizar a palabra pública**: falar sen ter que performar seguridade constante, nin demostrar máis do necesario.
