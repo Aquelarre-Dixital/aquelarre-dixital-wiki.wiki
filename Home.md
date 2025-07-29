@@ -1,6 +1,6 @@
 # 🌒 Aquelarre Dixital · Wiki
 
-Benvidas á wiki de **Aquelarre Dixital**, unha comunidade de mulleres galegas en tecnoloxía que constrúe un espazo seguro, colaborativo e diverso para compartir e soster experiencias, aprender e formarse, coidarse e tecer redes de apoio.
+Benvidas á wiki de **Aquelarre Dixital**, unha comunidade de mulleres galegas (tanto oriximarias como residentes)  en tecnoloxía que constrúe un espazo seguro, colaborativo e diverso para compartir e soster experiencias, aprender e formarse, coidarse e tecer redes de apoio.
 
 ## 📚 Índice de contidos
 
