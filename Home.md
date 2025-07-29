@@ -26,4 +26,5 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ## 💌 Este espazo é para ti 
 > Se queres colaborar, aprender ou simplemente sentirte acompañada neste camiño.  
-> 🔥 **Benvida ao aquelarre, compañeira.** 💜🧙‍♀️
+> 🔥 **Benvida ao aquelarre, compañeira.** 💜🧙‍♀️ 
+> Únete o Telegram ou o discord que podes atopar no [README](https://github.com/Aquelarre-Dixital).
