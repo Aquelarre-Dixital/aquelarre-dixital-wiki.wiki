@@ -21,7 +21,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 - [Código de conduta](./Codigo-de-conduta)
 
 ### 🧰 Recursos útiles
-- [Ligazóns, ferramentas e materiais](./Recursos)
+- [Ligazóns, ferramentas e materiais](./Ligazóns, ferramentas e materiais)
 - [Comunidades afíns](./Comunidades)
 
 ## 💌 Este espazo é para ti 
