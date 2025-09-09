@@ -27,7 +27,7 @@ _**Accionables**_
 - 🧭 Deseñar unha árbore de capacidades colaborativa.
 - 🛡️ Traballar nun código de conduta (online e presencial).
 - 🛡️ Traballar na web de astro (https://github.com/Aquelarre-Dixital/website).
-  - Dar visibilidade as integrantes da comunidade que queiram a traves da faxina web.
+  - Dar visibilidade as integrantes da comunidade que queiran a través da páxina web.
 - ⚖️ Buscar apoio legal ou asesoramento externo.
 - 🗂️ Comezar a identificar temas para grupos de traballo (formación, coidados, visibilidade, legal, etc).
 
