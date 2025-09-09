@@ -1,4 +1,4 @@
-# Acta reunion
+# Actas de reunion
 
 > [!WARNING] 
 > _As ligazóns que ves aquí non son capturas de pantalla dun momento concreto, vamolas actualizando con cada reunión para ser en conta a opinión de todas, xa que todo esta aberto a cambio e mellora._
