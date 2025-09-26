@@ -35,10 +35,12 @@
   - Comentarios anónimos
   - Xestionar o buzón de maneira xusta, e anónima: cómo facelo?
 - (_**En progreso**_) Creación dun calendario de eventos (externos e internos)
+- (_**En progreso**_) Canles de difusión de información para que a xente non se abrume en Telegram
 
 ## ⚖️ Outras necesidades
 - (_**En progreso**_) Buscar apoio legal ou asesoramento externo. Falamos xa con varias personas e vamos facer unha especie de taller de preguntas.
 - (_**Aplazado**_) Creacion dunha listaxe de empresas molonas.
+
 
 # ✅ Feito
 
