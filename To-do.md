@@ -12,7 +12,8 @@
 - (_**En progreso**_) Organización do mentoring: A árbore de capacidades
   - (_**En progreso**_) Temos que facer perfiles de competencias de que quiera ser mentor e mentorizado (crear formulario).
   - (_**En progreso**_) Temos que saber que necesidades cubrimos (crear formulario).
-  - (_**En progreso**_) Proxectos entre nos, levalos mais a terra.
+  - (_**En progreso**_) Proxectos entre nos, levalos mais a terra. 
+    - Proyecto: Facer bot para vincular con telegram discord e viceversa.
 
 ## 🎤 Talleres e charlas
 - (_**En progreso**_) Evento: Santander Vigo, lighting talks
