@@ -23,7 +23,7 @@ Aberto a todo o mundo. Queres saber como falar en público? E algo que che aterr
 📍1semana Decemebro, buscar local. 
 Ponente: Pilar. 
 
-### Saude mental e desenvolvimento
+### Saude mental e desenvolvemento
 📍Ultima semana Xaneiro, buscar local. 
 Ponente: Icia. 
 
