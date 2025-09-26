@@ -14,7 +14,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 - [Necesidades detectadas e como suplilas](./Necesidades)
 
 ### 🛠 Organización interna
-- [Como nos organizamos: Reunións e grupos de traballo](./Organizacion)
+- [Como nos organizamos: Reunións](./Organizacion)
 - [Temas pendientes](./To-do)
 
 ### 📝 Documentos e dinámicas
