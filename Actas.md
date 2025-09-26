@@ -12,6 +12,8 @@ _TO-DO_
 ## Segunda reunión
 **_📅 30/08/2025 · 📍 Coruña Espazo TEUs Azahar · 🤝🖥 Presencial e remoto_**
 
+ 📝 Notas tomadas por [Dafne](https://github.com/dafnenliste-ship-it).
+
 Axenda: Que vamos facer nos vindeiros meses.
 
 **Temas trados e onde consultalos:**
@@ -25,6 +27,8 @@ Axenda: Que vamos facer nos vindeiros meses.
 ## Primeira reunión
 
 **_📅 29/07/2025 · 📍 Xalo · 🤝 Presencial_**
+
+ 📝 Notas tomadas por [Icia](https://github.com/IciaCarroBarallobre).
 
 **Axenda**: Definir quen somos, que necesitamos e como organizarnos.
 
