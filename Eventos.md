@@ -6,6 +6,19 @@ Sempre que queiramos suplir unha necesidade de formación, priorizar que veñan 
 
 Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen mais a terra acabaran aqui.
 
+## Propostas nosa
+
+### SanMain
+📍Outubro, buscar local.
+
+Evento do Aquelarre Outubro, festexar SanMain.
+
+### Falar en público
+📍Novembro, buscar local. 
+Ponente: Carol. 
+
+Aberto a todo o mundo. Queres saber como falar en público? E algo que che aterra? Non te perdas esta charla. É de caracter interactiva e práctica.  
+
 ## Propostas con outras comunidades
 
 - Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
