@@ -1,39 +1,27 @@
 # 🛠 Organización
 
-Necesitamos que sexa conciliable e permita sostibilidade no tempo, reparto das tarefas e espazos para participar segundo o interese e a dispoñibilidade de cada quen. Dende propoñer unha idea puntual até soste-la coordinación dun grupo de traballo.
+Necesitamos organizarnos dunha maneira que sexa conciliable e sostibilidade no tempo, polo que vamos ir repartindo as tarefas e o lugar (incluindo online) dos encontros co obxetivo de facilitar a participación de cada quen. 
 
 ## 📆 Reunións
 
-- **Reunións mensuais**:  Abordaremos os temas abertos, propostas, necesidades ou puntos urxentes. Buscaremos que sexan híbridas: presenciais por zonas que se conecten entre elas de forma online. Ademais de online se a xente no rural non lle é conciliable o ir os puntos presenciais.
+- **Reunións mensuais**: Reunións organizativas, onde tratar temas abertos ou onde xordan novas necesidades e propostas. Buscaremos que sexan híbridas: presenciais por zonas que se conecten entre elas de forma online (discord), ademais de online se a xente non lle é conciliable ir os puntos presenciais. 
 
 - **Reunións trimestrais presenciais**: Xuntanza nun punto común e rural, para compartir tempo presencial, fortalecer vínculos e celebrar a comunidade.
 
 - Cada reunión terá:
-  - ⏱ Unha persoa xestora do tempo e de que non se desvarie.
-  - 📝 Alguén encargada de tomar acta
-  - ✅ Peche con accións concretas (accionables)
+  - ⏱ Xestora do tempo e de que non se desvarie, tamén encargada de propor descansos entre puntos.
+  - 📝 Encargada de tomar acta, esta debe ser dixital para que poida ser accesible despois da reu.
+  - ✅ Peche con accións concretas (accionables) que revisar nas reunions posteriores.
   - 👀 Os temas a tratar veñen falados previamente, para organizar a importancia e o tempo. Se xurde algun novo non pasa nada se o permite a xestora do tempo.
 
 
-## 👩‍👩‍👧‍👧 Grupos de traballo
-
-A organización baséase en **grupos por áreas ou intereses**, que se poden activar ou pausar segundo necesidades. Exemplo de grupos:
-
-- 💻 Tecnoloxía e formación
-- 📢 Visibilidade e comunicación
-- 🛡️ Coidados e saúde mental
-- ⚖️ Legal e laboral
-- 🌍 Comunidades e redes
-- 🧰 Ferramentas e infraestruturas
-
-Cada grupo pode organizarse como precise, sempre con transparencia e espíritu colaborativo. **As tarefas repártense e revisan de forma coidada**, para evitar a sobrecarga.
-
 ## 💬 Comunicación
 
-- Usamos **Discord** como espazo principal de coordinación, conversa e apoio diario. Incluso para as reunions cando sexan online.
+- Usamos **Discord** como foro e como lugar de eventos (incluindo as reunions).
+- Usamos **Telegram** como espazo principal de conversa, anuncio e apoio diario.
 - Esta **wiki** funciona como repositorio vivo da información compartida.
-- A web recollerá os contidos públicos e visibles.
-- Ainda esta por ver onde queremos ter presenza.
+- A web recollerá coñecemento propio das conversas diarias para non pérlelo (blog).
+- En canto a redes sociales dedimos ter presenza en LinkedIn e Instagram polo de agora. Chequea a páxina de [Redes sociais para mais info](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki/wiki/Redes-sociais).
 
 ## Outras comunidades 
 
