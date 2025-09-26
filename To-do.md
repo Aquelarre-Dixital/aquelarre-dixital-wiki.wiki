@@ -28,6 +28,8 @@
 
 ## 📅 Organización
 - (_**En progreso**_) Crear un ROADMAP
+- (_**En progreso**_) Buzon de problemas anonimo
+- (_**En progreso**_) Creación dun calendario de eventos (externos e internos)
 
 ## ⚖️ Outras necesidades
 - (_**En progreso**_) Buscar apoio legal ou asesoramento externo. Falamos xa con varias personas e vamos facer unha especie de taller de preguntas.
