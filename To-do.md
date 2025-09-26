@@ -1,27 +1,31 @@
-# A facer
+# 📌 A facer
 
-## Visibilidade
+## 🔎 Visibilidade
 
-- (_**Concurso en telegram**_) Redes sociais: Crear logo e arte
+- (_**En progreso**_) Redes sociais: Crear logo e arte, concurso en telegram ata o 30/10/25
 - (_**Aplazado ata ter logo**_) Redes sociais: Crear Linkedin e Instagram
 - (_**Aplazado**_) Web: Traballar na web de astro 
 - (_**Aplazado**_) Web: Traballar no blog para non perder coñecemento en telegram 
 - (_**Aplazado**_) Web: Dar visibilidade as integrantes da comunidade que queiran a través da páxina web.
 
-## Mentoring
+## 🌱 Mentoring
 - (_**En progreso**_) Organización do mentoring: A árbore de capacidades
 
-## Talleres
-- Santander Vigo, lighting talks
+## 🎤 Talleres e charlas
+- (_**En progreso**_) Evento: Santander Vigo, lighting talks
+- Propostas de charlas:
+   - Como falar en público (Carol)
+   - Saude mental e traballar en tecnoloxia (Icia)
 
-## Outras necesidades
-- (_**En progreso**_) ⚖️ Buscar apoio legal ou asesoramento externo. Falamos xa con varias personas e vamos facer unha especie de taller de preguntas.
-- (_**Aplazado**_) ⚖️ Creacion dunha listaxe de empresas molonas.
+## ⚖️ Outras necesidades
+- (_**En progreso**_) Buscar apoio legal ou asesoramento externo. Falamos xa con varias personas e vamos facer unha especie de taller de preguntas.
+- (_**Aplazado**_) Creacion dunha listaxe de empresas molonas.
 
-# Feito
+# ✅ Feito
 
-- Taller de Discord! 
-- Crear o Discord! 
-- Manter a Wiki viva! 
+- Taller de Discord
+- Manter a Wiki viva 
 - Enquisa sobre necesidades internas, grado de implicación e visión do grupo! 
 - Traballar nun código de conduta (online e presencial).
+- Crear o Discord e Telegram
+- Organizar reus en Lume
