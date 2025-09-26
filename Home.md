@@ -23,6 +23,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🧰 Recursos útiles
 - [Ligazóns, ferramentas e materiais](./Ligazóns,-ferramentas-e-materiais)
+- [Redes sociais](./Redes-sociais)
 - [Comunidades afíns](./Comunidades)
 
 ## 💌 Este espazo é para ti 
