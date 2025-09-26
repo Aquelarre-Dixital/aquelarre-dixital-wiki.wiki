@@ -32,6 +32,8 @@
 ## 📅 Organización
 - (_**En progreso**_) Crear un ROADMAP
 - (_**En progreso**_) Buzon de problemas anonimo
+  - Comentarios anónimos
+  - Xestionar o buzón de maneira xusta, e anónima: cómo facelo?
 - (_**En progreso**_) Creación dun calendario de eventos (externos e internos)
 
 ## ⚖️ Outras necesidades
