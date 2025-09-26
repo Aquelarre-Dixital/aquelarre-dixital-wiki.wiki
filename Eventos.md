@@ -10,6 +10,7 @@ Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen m
 
 - Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
 - 📍 Novembro, Pontevedra. BeautifulBees para falar no coliving sobre como formar unha comunidade tech de mulleres.
+- Xornada Power. Propuxeronnos un taller sobre empoderamento. Buscar datas e local. Contacto Carol.
 
 Sempre podedes mandar un correo :) 
 
