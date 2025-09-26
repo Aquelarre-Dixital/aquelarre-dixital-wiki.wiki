@@ -19,6 +19,8 @@
 - Propostas de charlas:
    - Como falar en público (Carol)
    - Saude mental e traballar en tecnoloxia (Icia)
+- Necesidades detectadas:   
+  - Charlas sobre negociación salarial e creación de CV
 
 ## 📅 Organización
 - (_**En progreso**_) Crear un ROADMAP
