@@ -21,6 +21,9 @@
    - Como falar en público (Carol)
    - Saude mental e traballar en tecnoloxia (Icia)
    - Software verde e sostibilidade (Carol)
+   - Charla: Que esperar como developer se che toca traballar cunha consultora de data (Pilar)
+   - Xornadas legalegalización. (Falar con Maremisa Blanca)
+   - Xornadas IA (Da comunidade Cova e falar con Laura Castro, pedirlle se pode repetir a de ChatGPT. Da universidade, nomes propostos Veronica Bolon e Amparo Alonso)
 - Propostas de taller:
    - Taller de instalación de SO libres en todo tipo de devices (Diana, Abril)
 - Necesidades detectadas:   
