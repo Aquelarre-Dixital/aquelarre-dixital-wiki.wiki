@@ -19,6 +19,10 @@ Ponente: Carol.
 
 Aberto a todo o mundo. Queres saber como falar en público? E algo que che aterra? Non te perdas esta charla. É de caracter interactiva e práctica.  
 
+### Que esperar como developer de traballar cunha consultara de data
+📍1semana Decemebro, buscar local. 
+Ponente: Pilar. 
+
 ## Propostas con outras comunidades
 
 - Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
