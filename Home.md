@@ -18,6 +18,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 ### 🛠 Organización interna
 - [Reunións](./Organizacion)
 - [Pendientes](./To-do)
+- [Proxectos](./Proxectos)
 
 ### 📝 Documentos e dinámicas
 - [Actas de reunións](./Actas)
