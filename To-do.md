@@ -16,7 +16,7 @@
     - Proyecto: Facer bot para vincular con telegram discord e viceversa.
 
 ## 🎤 Talleres e charlas
-- (_**En progreso**_) Evento: Santander Vigo, lighting talks
+- (_**Aplazado**_) Evento: Santander Vigo, lighting talks. Ano que ven.
 - Propostas de charlas:
    - Como falar en público (Carol)
    - Saude mental e traballar en tecnoloxia (Icia)
