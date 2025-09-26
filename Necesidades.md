@@ -98,4 +98,6 @@ Moitas de nós temos experiencias, ideas ou coñecementos que queremos compartir
 
 Na primeira reunión presencial en Xalo (19-07-25).
 
+## 🎤 Asesoramento legal
 
+Faremos tanto charlas como exporemos recursos por aqui. Ex: Colegio de graduados sociales
