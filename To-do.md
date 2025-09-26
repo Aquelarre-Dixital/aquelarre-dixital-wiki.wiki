@@ -17,6 +17,9 @@
    - Como falar en público (Carol)
    - Saude mental e traballar en tecnoloxia (Icia)
 
+## Organización
+- Crear un ROADMAP
+
 ## ⚖️ Outras necesidades
 - (_**En progreso**_) Buscar apoio legal ou asesoramento externo. Falamos xa con varias personas e vamos facer unha especie de taller de preguntas.
 - (_**Aplazado**_) Creacion dunha listaxe de empresas molonas.
