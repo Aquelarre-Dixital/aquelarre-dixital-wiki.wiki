@@ -19,6 +19,9 @@
 - Propostas de charlas:
    - Como falar en público (Carol)
    - Saude mental e traballar en tecnoloxia (Icia)
+   - Software verde e sostibilidade (Carol)
+- Propostas de taller:
+   - Taller de instalación de SO libres en todo tipo de devices (Diana, Abril)
 - Necesidades detectadas:   
   - Charlas sobre negociación salarial e creación de CV
 
