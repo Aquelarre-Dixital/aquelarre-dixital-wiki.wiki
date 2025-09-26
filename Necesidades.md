@@ -18,7 +18,7 @@ Esta lista de necesidades non é estática, sempre poden xurdir necesidades nova
 
 📍 **Onde xurdiu esta necesidade**? 
 
-Na primeira reunión presencial en Xalo (19-07-25).
+Na primeira reunión presencial en Xalo (19-07-25). Estase a traer a terra na páxina [Mentoring](./Mentoring)
 
 ## 📄 Orientación laboral
 
