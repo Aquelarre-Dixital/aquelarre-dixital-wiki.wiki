@@ -4,16 +4,13 @@ Necesitamos organizarnos dunha maneira que sexa conciliable e sostibilidade no t
 
 ## 📆 Reunións
 
-- **Reunións mensuais**: Reunións organizativas, onde tratar temas abertos ou onde xordan novas necesidades e propostas. Buscaremos que sexan híbridas: presenciais por zonas que se conecten entre elas de forma online (discord), ademais de online se a xente non lle é conciliable ir os puntos presenciais. 
-
-- **Reunións trimestrais presenciais**: Xuntanza nun punto común e rural, para compartir tempo presencial, fortalecer vínculos e celebrar a comunidade.
-
-- Cada reunión terá:
+- **Reunións mensuais**: Reunións organizativas, onde tratar temas abertos ou onde xordan novas necesidades e propostas. Buscaremos que sexan híbridas: presenciais por zonas que se conecten entre elas de forma online (discord), ademais de online se a xente non lle é conciliable ir os puntos presenciais. Estas reunións terán:
   - ⏱ Xestora do tempo e de que non se desvarie, tamén encargada de propor descansos entre puntos.
   - 📝 Encargada de tomar acta, esta debe ser dixital para que poida ser accesible despois da reu.
   - ✅ Peche con accións concretas (accionables) que revisar nas reunions posteriores.
   - 👀 Os temas a tratar veñen falados previamente, para organizar a importancia e o tempo. Se xurde algun novo non pasa nada se o permite a xestora do tempo.
 
+- **Reunións trimestrais presenciais**: Xuntanza nun punto común e rural, para compartir tempo presencial, fortalecer vínculos e celebrar a comunidade.
 
 ## 💬 Comunicación
 
