@@ -13,6 +13,11 @@ Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen m
 
 Evento do Aquelarre Outubro, festexar SanMain.
 
+### Empoderamento
+📍Outubro
+
+Proposto
+
 ### Falar en público
 📍Novembro, buscar local. 
 Ponente: Carol. 
