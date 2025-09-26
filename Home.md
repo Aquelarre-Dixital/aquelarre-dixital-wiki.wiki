@@ -12,6 +12,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🔄 Necesidades e obxectivos
 - [Necesidades detectadas e como suplilas](./Necesidades)
+- [Mentoring](./Mentoring)
 
 ### 🛠 Organización interna
 - [Como nos organizamos: Reunións](./Organizacion)
