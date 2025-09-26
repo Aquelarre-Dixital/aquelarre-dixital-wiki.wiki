@@ -9,7 +9,7 @@ Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen m
 ## Propostas con outras comunidades
 
 - Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
-- 📍 Novembro, Pontevedra.  
+- 📍 Novembro, Pontevedra. BeautifulBees para falar no coliving sobre como formar unha comunidade tech de mulleres.
 
 Sempre podedes mandar un correo :) 
 
