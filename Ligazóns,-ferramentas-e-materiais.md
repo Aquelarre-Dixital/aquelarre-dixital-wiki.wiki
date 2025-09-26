@@ -1,6 +1,5 @@
 # Ligazóns, ferramentas e materiais
 
-+
 ## Posibles sitios de reunión
 - Falar co Muncyt, necesitamos falar con eles a través de correo. (Proposto por Estefanía)
 - Centros cívicos: Dispoñibilidade variable. 
