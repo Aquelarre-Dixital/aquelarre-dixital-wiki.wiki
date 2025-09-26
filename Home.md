@@ -16,7 +16,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 - [Eventos, talleres e charlas](./Eventos)
 
 ### 🛠 Organización interna
-- [Como nos organizamos: Reunións](./Organizacion)
+- [Reunións](./Organizacion)
 - [Pendientes](./To-do)
 
 ### 📝 Documentos e dinámicas
