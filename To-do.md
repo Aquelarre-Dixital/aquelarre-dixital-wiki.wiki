@@ -27,7 +27,7 @@
 - Propostas de taller:
    - Taller de instalación de SO libres en todo tipo de devices (Diana, Abril)
 - Necesidades detectadas:   
-  - Charlas sobre negociación salarial e creación de CV
+  - Charlas sobre negociación salarial e creación de CV (Falar con ymca, coñecidos de Pilar)
 
 ## 📅 Organización
 - (_**En progreso**_) Crear un ROADMAP
