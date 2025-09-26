@@ -1,10 +1,17 @@
-# Charlas, talleres y eventos
+# Charlas, talleres e eventos
 
 Queremos un evento propio? No de momento, solo las lightings.
 
 Sempre que queiramos suplir unha necesidade de formación, priorizar que veñan mulleres a dar a formación. 
 
 Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen mais a terra acabaran aqui.
+
+## Propostas con outras comunidades
+
+- Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
+- 📍 Novembro, Pontevedra.  
+
+Sempre podedes mandar un correo :) 
 
 ## Feito
 
