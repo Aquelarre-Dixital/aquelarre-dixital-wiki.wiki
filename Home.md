@@ -17,7 +17,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🛠 Organización interna
 - [Como nos organizamos: Reunións](./Organizacion)
-- [Temas pendientes](./To-do)
+- [Pendientes](./To-do)
 
 ### 📝 Documentos e dinámicas
 - [Actas de reunións](./Actas)
