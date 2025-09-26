@@ -46,3 +46,11 @@ Iso significa que **non todo cabe**, e que **priorizamos a protección das que m
 ## 📣 Este código está vivo
 
 Este documento **non é pechado nin perfecto**. Está aberto a revisións e achegas, e pode evolucionar co tempo e coa experiencia da comunidade.
+
+## 📣 Codigo de conducta: De aqui non sae
+
+Se alguen di isto faise explicito que non pode sair de aquí o que se conte, non todas sabemos o que non se pode contar asi que explicitalo axudanos a todas. Neste tema pidese cabeza, se o tema é grave de facto non pode sair.
+
+## 📣 Codigo de conducta: Ambiente turbio
+
+Se este comentario sae nunha reu é unha forma de sentarnos a mediar entre todas o que sexa que este a pasar ou ser percibido por algunhas.
