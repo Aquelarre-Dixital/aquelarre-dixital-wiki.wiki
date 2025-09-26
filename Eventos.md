@@ -11,7 +11,7 @@ Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen m
 ### SanMain
 📍Outubro, buscar local.
 
-Evento do Aquelarre Outubro, festexar SanMain.
+Evento do Aquelarre Outubro, festexar SanMain. Interna. Sacar votación.
 
 ### Empoderamento
 📍Outubro
