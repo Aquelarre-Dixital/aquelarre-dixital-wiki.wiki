@@ -16,7 +16,7 @@ Evento do Aquelarre Outubro, festexar SanMain.
 ### Empoderamento
 📍Outubro
 
-Proposto
+...
 
 ### Falar en público
 📍Novembro, buscar local. 
