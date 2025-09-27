@@ -46,4 +46,4 @@ Ao que nos gustaría aspirar:
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| - | [[Índice\|Home]] | [[Necesidades detectadas e como suplilas\|Necesidades]]|
+| - | [[Índice\|Home]] | [[Arte e identidade visual\|Arte-e-identidade]]|
