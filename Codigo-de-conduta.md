@@ -54,3 +54,14 @@ Se alguen di isto faise explicito que non pode sair de aquí o que se conte, non
 ## 📣 Codigo de conducta: Ambiente turbio
 
 Se este comentario sae nunha reu é unha forma de sentarnos a mediar entre todas o que sexa que este a pasar ou ser percibido por algunhas.
+
+# 📖 Navegando...
+
+> POR QUE CANDO UNHA MULLER É SEGURA DE SÍ MESMA E PODEROSA, CHÁMANLLE BRUXA?
+
+<img width="331" height="228" alt="Lisa Simpson quote" src="https://github.com/user-attachments/assets/a5c89030-7342-40cb-a741-caf941bf67de" />
+
+
+| ⬅️ Anterior | 🏠 Índice | Next ➡️        |
+| ----------- | -------- | -------------- |
+| [[Actas\| Actas]] | [[Índice\|Home]] | [[Ligazóns, ferramentas e materiais\| Ligazóns,-ferramentas-e-materiais]]|
