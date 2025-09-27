@@ -12,13 +12,15 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🔄 Necesidades e obxectivos
 - [Necesidades detectadas e como suplilas](./Necesidades)
+
+Parte de como suplilas:
 - [Mentoring](./Mentoring)
 - [Eventos, talleres e charlas](./Eventos)
+- [Proxectos](./Proxectos)
 
 ### 🛠 Organización interna
 - [Reunións](./Organizacion)
 - [Pendientes](./To-do)
-- [Proxectos](./Proxectos)
 
 ### 📝 Documentos e dinámicas
 - [Actas de reunións](./Actas)
