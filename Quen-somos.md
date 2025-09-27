@@ -6,11 +6,12 @@ Xurdimos da necesidade de rachar co illamento, co cuestionamiento (tanto interno
 
 Reunímonos tamén porque cremos que a tecnoloxía pode —e debe— ser transformada. Queremos construír unha comunidade tecnolóxica que nos represente: que incorpore as nosas vivencias, linguaxes e necesidades desde unha mirada transxeneracional e transcultural; sen importar o rol que teñas dentro da tecnoloxía ou a tua experiencia: estudantes, desenvolvedoras, administradoras de sistemas, xestoras, deseñadoras, investigadoras, profesoras, etc. Non vimos ocupar un espazo no que xa existe —vimos ampliar os marcos, mudar as regras e participar activamente na súa reinvención.
 
-_**Entón... a quen vai dirixido?**_
+Entón... _**A quen vai dirixido?**_
 
 A todas as mulleres vinculadas ao mundo da tecnoloxía en Galicia, sen importar idade, nivel de experiencia ou rol.
 
-Damos especial interese a mulleres que moitas veces se senten desprazadas, como inmigrantes, persoas LGTB+, con diversidade funcional ou neurolóxica, e calquera identidade ou experiencia que desexe participar.
+<img width="295" height="203" alt="Foto da formación do Aquelarre" src="https://github.com/user-attachments/assets/85c47f5f-53f6-4c4f-ad1e-7748e1214780" />
+
 
 # 💜 Valores
 
@@ -40,7 +41,7 @@ Ao que nos gustaría aspirar:
 
 > POR QUE CANDO UNHA MULLER É SEGURA DE SÍ MESMA E PODEROSA, CHÁMANLLE BRUXA?
 
-<img width="331" height="228" alt="Screenshot 2025-09-28 at 00 29 57" src="https://github.com/user-attachments/assets/a5c89030-7342-40cb-a741-caf941bf67de" />
+<img width="331" height="228" alt="Lisa Simpson quote" src="https://github.com/user-attachments/assets/a5c89030-7342-40cb-a741-caf941bf67de" />
 
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
