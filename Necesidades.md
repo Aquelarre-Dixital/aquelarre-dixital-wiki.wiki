@@ -5,7 +5,7 @@ Esta lista de necesidades non é estática, sempre poden xurdir necesidades nova
 **Táboa de contidos**
 
 - [🤝 Mentoría](#-Mentoría) 
-- [📄 Orientación laboral](#-Orientación-laboral) 
+- [📄 Orientación laboral](#-Orientación-laboral-e-legal) 
 - [📚 Formación](#-Formación) 
 - [🧠 Saúde mental](#-Saúde-mental) 
 - [🎤 Visibilización acompañada](#-Visibilización-acompañada) 
