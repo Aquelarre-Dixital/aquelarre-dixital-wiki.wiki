@@ -23,3 +23,16 @@ Necesitamos organizarnos dunha maneira que sexa conciliable e sostibilidade no t
 ## Outras comunidades 
 
 Hai outras comunidades de mulleres que das que nos encantaría aprender de cómo organizarnos e facer que isto funcione. 
+
+
+# 📖 Navegando...
+
+> POR QUE CANDO UNHA MULLER É SEGURA DE SÍ MESMA E PODEROSA, CHÁMANLLE BRUXA?
+
+<img width="331" height="228" alt="Lisa Simpson quote" src="https://github.com/user-attachments/assets/a5c89030-7342-40cb-a741-caf941bf67de" />
+
+
+| ⬅️ Anterior | 🏠 Índice | Next ➡️        |
+| ----------- | -------- | -------------- |
+| [[Proxectos\|Proxectos]] | [[Índice\|Home]] | [[Tarefas\|TO-DO]]|
+
