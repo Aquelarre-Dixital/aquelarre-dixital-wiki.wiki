@@ -19,3 +19,12 @@ Estos valores son prácticas conscientes e colectivas que sostemos entre todas, 
 - 🌈 **Diversidade e interseccionalidade**: A nosa comunidade é transxeneracional, transcultural, antirracista, anticapacitista, diversa, do rural e accesible. Non importa o rol que teñas na tecnoloxía, todas temos dereito a formar parte e a ser recoñecidas. Non compartimos as mesmas vivencias, pero si o compromiso de crear espazos onde esas diferenzas sexan valoradas e protexidas.
 
 💫 Todo isto, sen perder nunca o horizonte: poñer á muller no centro, somos forza transformadora dentro e fóra da tecnoloxía.
+
+# 📖 Navigation
+
+Podes encontrar todos os contidos na páxina [[índice da wiki|Home]].
+
+
+| ⬅️ Anterior | 🏠 Índice | Next ➡️        |
+| ----------- | -------- | -------------- |
+| - | [[Índice\|Home]] | [[Necesidades detectadas e como suplilas\|Necesidades]]|
