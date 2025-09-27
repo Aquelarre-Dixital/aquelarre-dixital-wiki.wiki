@@ -4,11 +4,11 @@ Esta lista de necesidades non é estática, sempre poden xurdir necesidades nova
 
 **Táboa de contidos**
 
-- [🤝 Mentoría](./🤝-Mentoría) 
-- [📄 Orientación laboral](./📄-Orientación-laboral) 
-- [📚 Formación](./📚-Formación) 
-- [🧠 Saúde mental](./🧠-Saúde-mental) 
-- [🎤 Visibilización acompañada](./🎤-Visibilización-acompañada) 
+- [🤝 Mentoría](#🤝-Mentoría) 
+- [📄 Orientación laboral](#📄-Orientación-laboral) 
+- [📚 Formación](#📚-Formación) 
+- [🧠 Saúde mental](#🧠-Saúde-mental) 
+- [🎤 Visibilización acompañada](#🎤-Visibilización-acompañada) 
 
 > [!WARNING]  
 > O como suplilas debe ter en conta sempre os [[nosos principios\|Quen-somos]]. Exemplo, de buscar formadoras, na medida do posibel formadoras mulleres.
