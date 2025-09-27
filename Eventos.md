@@ -1,47 +1,51 @@
 # Charlas, talleres e eventos
 
-Queremos un evento propio? No de momento, solo las lightings.
+Este documento quedara como unha especie de ROADMAP dos seguintes eventos e tamen dos pasados para poder ver a nosa traxectoria. A diferenza dos de [Pendentes](./TO.DO) estes xa teñen data e estan mais na terra.
 
-Sempre que queiramos suplir unha necesidade de formación, priorizar que veñan mulleres a dar a formación. 
+## ROADMAP 2025-2026
 
-Chequear en [pendientes](./TO-DO) as charlas e talleres propostos. Se se traen mais a terra acabaran aqui.
+### Charla sobre Empoderamento (A determinar)
+📍 X Outubro
+Ponente: X
 
-## Propostas nosa
+<Engadir descripción>
 
-### SanMain
-📍Outubro, buscar local.
+### SanMain (2025-10-31)
+📍31 Outubro, buscar local en A Coruña. Evento interno.
 
-Evento do Aquelarre Outubro, festexar SanMain. Interna. Sacar votación.
+Cena de SanMain conmemorando a temática do Aquelarre, o día venres 31.
 
-### Empoderamento
-📍Outubro
-
-...
-
-### Falar en público
-📍Novembro, buscar local. 
+### Falar en público (Engadir data)
+📍X Novembro, buscar local. 
 Ponente: Carol. 
 
 Aberto a todo o mundo. Queres saber como falar en público? E algo que che aterra? Non te perdas esta charla. É de caracter interactiva e práctica.  
 
-### Que esperar como developer de traballar cunha consultara de data
+### Que esperar como developer de traballar cunha consultara de data (Engadir data)
 📍1semana Decemebro, buscar local. 
 Ponente: Pilar. 
 
-### Saude mental e desenvolvemento
+<Engadir descripción>
+
+### Saude mental e desenvolvemento (Engadir data)
 📍Ultima semana Xaneiro, buscar local. 
 Ponente: Icia. 
 
+<Engadir descripción>
 
-## Propostas con outras comunidades
-
-- Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
-- 📍 Novembro, Pontevedra. BeautifulBees para falar no coliving sobre como formar unha comunidade tech de mulleres.
-- Xornada Power. Propuxeronnos un taller sobre empoderamento. Buscar datas e local. Contacto Carol.
-
-Sempre podedes mandarnos un correo ao correo de Aquelarre :) 
 
 ## Feito
 
-- Taller uso de Discord
+- Taller uso de Discord, por Diana.
+- Tres reunions do Aquelarre.
 
+# 📖 Navegando...
+
+> POR QUE CANDO UNHA MULLER É SEGURA DE SÍ MESMA E PODEROSA, CHÁMANLLE BRUXA?
+
+<img width="331" height="228" alt="Lisa Simpson quote" src="https://github.com/user-attachments/assets/a5c89030-7342-40cb-a741-caf941bf67de" />
+
+
+| ⬅️ Anterior | 🏠 Índice | Next ➡️        |
+| ----------- | -------- | -------------- |
+| [[Mentoring\| Mentoring]] | [[Índice\|Home]] | [[Proxectos\|Proxectos]]|
