@@ -7,7 +7,7 @@ Benvidas á wiki de **Aquelarre Dixital**, unha comunidade de mulleres galegas (
 Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🧭 Identidade e valores
-- [Quen somos e cales son os nosos valores](./Quen-somos)
+- [Propósito, misión, visión e valores](./Quen-somos)
 
 
 ### 🔄 Necesidades e obxectivos
