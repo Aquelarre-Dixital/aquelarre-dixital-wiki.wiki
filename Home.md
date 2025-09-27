@@ -19,8 +19,8 @@ Parte de como suplilas:
 - [Proxectos](./Proxectos)
 
 ### 🛠 Organización interna
-- [Reunións](./Organizacion)
-- [Pendientes](./To-do)
+- [Organización](./Organizacion)
+- [Tarefas](./To-do)
 
 ### 📝 Documentos e dinámicas
 - [Actas de reunións](./Actas)
