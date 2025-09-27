@@ -13,3 +13,14 @@
 - Estamos a desenvolver un arbore de capacidades para organizar o mentoring.
   - Temos que facer perfiles de competencias de que quiera ser mentor e mentorizado (crear formulario).
 - Queremos que incluía axuda na búsqueda de empleo (incluido facer o CV)
+
+# 📖 Navegando...
+
+> POR QUE CANDO UNHA MULLER É SEGURA DE SÍ MESMA E PODEROSA, CHÁMANLLE BRUXA?
+
+<img width="331" height="228" alt="Lisa Simpson quote" src="https://github.com/user-attachments/assets/a5c89030-7342-40cb-a741-caf941bf67de" />
+
+
+| ⬅️ Anterior | 🏠 Índice | Next ➡️        |
+| ----------- | -------- | -------------- |
+| [[Necesidades e como suplilas\| Necesidades]] | [[Índice\|Home]] | [[Eventos, talleres e charlas\|Eventos]]|
