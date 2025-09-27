@@ -2,7 +2,7 @@
 
 **Aquelarre Dixital** é unha comunidade de **mulleres galegas en tecnoloxía** que se colectivizan para crear un espazo seguro onde compartir, soster experiencias e tecer redes de apoio e colaboración.
 
-Xurdimos da necesidade de rachar co illamento, a discriminación e a hostilidade que moitas atopamos no ámbito tecnolóxico. Queremos un lugar onde as nosas voces sexan recoñecidas, onde os nosos saberes diversos —traídos desde múltiples contextos— sexan valorados e postos en común.
+Xurdimos da necesidade de rachar co illamento, a discriminación e a hostilidade que moitas atopamos no ámbito tecnolóxico. Queremos un lugar onde as nosas voces sexan recoñecidas, as nosas necesidades escoitadas, e onde os nosos saberes diversos —traídos desde múltiples contextos— sexan valorados e postos en común.
 
 Reunímonos tamén porque cremos que a tecnoloxía pode —e debe— ser transformada. Queremos construír unha comunidade tecnolóxica que nos represente: que incorpore as nosas vivencias, linguaxes e necesidades desde unha mirada transxeneracional e transcultural; sen importar o rol que teñas dentro da tecnoloxía ou a tua experiencia: estudantes, desenvolvedoras, administradoras de sistemas, xestoras, deseñadoras, investigadoras, profesoras, etc. Non vimos ocupar un espazo no que xa existe —vimos ampliar os marcos, mudar as regras e participar activamente na súa reinvención.
 
