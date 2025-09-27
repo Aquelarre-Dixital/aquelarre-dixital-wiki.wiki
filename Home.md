@@ -8,7 +8,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🧭 Identidade e valores
 - [Propósito, misión, visión e valores](./Quen-somos)
-
+- [Arte e marca](./Arte-e-marca)
 
 ### 🔄 Necesidades e obxectivos
 - [Necesidades detectadas e como suplilas](./Necesidades)
@@ -29,7 +29,6 @@ Parte de como suplilas:
 ### 🧰 Recursos útiles
 - [Ligazóns, ferramentas e materiais](./Ligazóns,-ferramentas-e-materiais)
 - [Redes sociais](./Redes-sociais)
-- [Arte e marca](./Arte-e-marca)
 - [Comunidades afíns](./Comunidades)
 
 ## 💌 Este espazo é para ti 
