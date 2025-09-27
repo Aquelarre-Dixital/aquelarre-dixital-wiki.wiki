@@ -8,7 +8,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🧭 Identidade e valores
 - [Propósito, misión, visión e valores](./Quen-somos)
-- [Arte e marca](./Arte-e-marca)
+- [Arte e identidade visual](./Arte-e-marca)
 
 ### 🔄 Necesidades e obxectivos
 - [Necesidades detectadas e como suplilas](./Necesidades)
