@@ -1,5 +1,13 @@
 # 📌 A facer
 
+**📋 Táboa de contidos**
+
+- [🔎 Visibilidade](#-visibilidade)
+- [🌱 Mentoring](#-mentoring)
+- [🎤 Talleres e charlas](#-talleres-e-charlas)
+- [📅 Organización](#-organización)
+- [⚖️ Outras necesidades](#-outras-necesidades)
+- [🤝 Propostas con outras comunidades](#-propostas-con-outras-comunidades)
 ## 🔎 Visibilidade
 
 - (_**En progreso**_) Redes sociais: Crear logo e arte, concurso en telegram ata o 30/10/25
@@ -41,16 +49,10 @@
 - (_**En progreso**_) Buscar apoio legal ou asesoramento externo. Falamos xa con varias personas e vamos facer unha especie de taller de preguntas.
 - (_**Aplazado**_) Creacion dunha listaxe de empresas molonas.
 
+## Propostas con outras comunidades
 
-# ✅ Feito
-
-- Taller de Discord
-- Manter a Wiki viva 
-- Enquisa sobre necesidades internas, grado de implicación e visión do grupo! 
-- Traballar nun código de conduta (online e presencial).
-- Crear o Discord e Telegram
-- Organizar reus en Lume
-
+- Algunha meiga quere falar sobre JAVA? (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
+- 📍 Novembro, Pontevedra. BeautifulBees para falar no coliving sobre como formar unha comunidade tech de mulleres.
 
 # 📖 Navegando...
 
