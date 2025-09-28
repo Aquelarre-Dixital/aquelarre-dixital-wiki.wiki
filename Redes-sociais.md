@@ -1,6 +1,6 @@
 # Redes sociais
 
-Queremos ter Linkedin Instagram. Actualmente estamos na creación do logo e o branding.
+Queremos ter Linkedin Instagram. Actualmente estamos na creación do logo e o branding chequea [Arte e identidade](./arte-e-identidade).
 
 As usamos do seguinte modo:
 - Discord (Foro)
