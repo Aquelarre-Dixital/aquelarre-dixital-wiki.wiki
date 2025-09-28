@@ -2,6 +2,8 @@
 
 Necesitamos organizarnos dunha maneira que sexa conciliable e sostibilidade no tempo, polo que vamos ir repartindo as tarefas e o lugar (incluindo online) dos encontros co obxetivo de facilitar a participación de cada quen. 
 
+Os nosos eventos creanse en [Luma](https://luma.com/user/usr-3LbcxQvbqRJE3ak).
+
 ## 📆 Reunións
 
 - **Reunións mensuais**: Reunións organizativas, onde tratar temas abertos ou onde xordan novas necesidades e propostas. Buscaremos que sexan híbridas: presenciais por zonas que se conecten entre elas de forma online (discord), ademais de online se a xente non lle é conciliable ir os puntos presenciais. Estas reunións terán:
