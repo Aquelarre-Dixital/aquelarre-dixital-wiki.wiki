@@ -1,4 +1,4 @@
-TODO, poremos por aqui todos os recursos e arte do Aquelarre :) 
+TODO, poremos por [repositorio da wiki](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki) todos os recursos e arte oficial do Aquelarre :) 
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
