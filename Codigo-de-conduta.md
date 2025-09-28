@@ -1,5 +1,16 @@
 # 🛡️ Código de Conduta de Aquelarre Dixital
 
+**Táboa de contidos**
+
+- [🌿 Por que un código?](#-por-que-un-código)
+- [💜 Compromisos básicos](#-compromisos-básicos)
+- [⚠️ Comportamentos que non toleramos](#️-comportamentos-que-non-toleramos)
+- [🧘‍♀️ En caso de conflito](#️-en-caso-de-conflito)
+- [🧙‍♀️ Espazos seguros, non neutros](#️-espazos-seguros-non-neutros)
+- [📣 Este código está vivo](#-este-código-está-vivo)
+- [📣 Código de conducta: De aquí non sae](#-codigo-de-conducta-de-aqui-non-sae)
+- [📣 Código de conducta: Ambiente turbio](#-codigo-de-conducta-ambiente-turbio)
+- [📖 Navegando...](#-navegando)
 ## 🌿 Por que un código?
 
 Porque queremos que Aquelarre Dixital sexa un **espazo seguro, sostible e coidado** para todas as que participamos. Este código axúdanos a construílo de forma consciente, colectiva e con criterios claros. Non está feito para controlar, senón para **protexer, acompañar e nomear límites**.
