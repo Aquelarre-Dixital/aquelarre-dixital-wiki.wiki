@@ -3,11 +3,16 @@
 > [!WARNING] 
 > _As ligazóns que ves aquí non son capturas de pantalla dun momento concreto, vamolas actualizando con cada reunión para ser en conta a opinión de todas, xa que todo esta aberto a cambio e mellora._
 
+A lista de tarefas actualizarase directamente en [tarefas](./TO-DO).
 
 ## Terceira reunión
 **_📅 26/09/2025 · 📍 Coruña Espazo TEUs Azahar · 🤝🖥 Presencial e remoto_**
 
-_TO-DO_
+ 📝 Notas tomadas por Estefania.
+
+**Axenda**: Revisar pendientes, posicionamento sobre a IA e levar a terra as propostas das anteriores reuniones.
+
+**Temas trados e onde consultalos:** TO-DO
 
 ## Segunda reunión
 **_📅 30/08/2025 · 📍 Coruña Espazo TEUs Azahar · 🤝🖥 Presencial e remoto_**
@@ -37,17 +42,6 @@ Axenda: Que vamos facer nos vindeiros meses.
   - Necesidades ([Plasmado na wiki](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki/wiki/Necesidades))
   - Organización ([Plasmado na wiki](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki/wiki/Organizacion))
   - Código de conducta ([Plasmado na wiki](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki/wiki/Necesidades))
-
-_**Accionables**_
-- 📌 Crear esta wiki como espazo vivo e compartido.
-- 📋 Lanzar enquisa interna sobre necesidades, intereses e graos de implicación.
-- 🧭 Deseñar unha árbore de capacidades colaborativa.
-- 🛡️ Traballar nun código de conduta (online e presencial).
-- 🛡️ Traballar na web de astro (https://github.com/Aquelarre-Dixital/website).
-  - Dar visibilidade as integrantes da comunidade que queiran a través da páxina web.
-- ⚖️ Buscar apoio legal ou asesoramento externo.
-- 🗂️ Comezar a identificar temas para grupos de traballo (formación, coidados, visibilidade, legal, etc).
-
 
 # 📖 Navegando...
 
