@@ -1,13 +1,16 @@
 # Ligazóns, ferramentas e materiais
 
-## Posibles sitios de reunión
+
+## Posibles locais
+
+### Posibles sitios de reunión
 - Falar co _Muncyt_, necesitamos falar con eles a través de correo. (Proposto por Estefanía)
 - _Centros cívicos_: Dispoñibilidade variable. 
 - _Espazos TEUs_: Dispoñibilidade limitada. Non hai WIFI. Os ocos libres vanse rapidísimo.
 
 _Pensar se ser unha asociacion axudarianos en conseguir un espazo_
 
-## Posibles sitios de charlas, talleres ou eventos
+### Posibles sitios de charlas, talleres ou eventos
 
 - _Ciudade das TICs_, bastante grande pero cunha saliña. Descrubrir cómo aplicar para o espazo.
 
