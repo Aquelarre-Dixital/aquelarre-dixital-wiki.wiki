@@ -61,7 +61,7 @@ _Aplazado_...
   - Comentarios anónimos sobre a comunidade para feedback
 
 ## ⚖️ Outras necesidades
-- [] Buscar apoio legal ou asesoramento externo.
+- [ ] Buscar apoio legal ou asesoramento externo.
 
 _Aplazado_...
 - Creacion dunha listaxe de empresas molonas.
@@ -69,7 +69,7 @@ _Aplazado_...
 ## Propostas con outras comunidades
 
 - [ ] Aquellare & JAVA (Proposto por Alberto de [CoruñaJUG](corunajug@gmail.com)).
-- [ ]📍 Novembro, Pontevedra. BeautifulBees para falar no coliving sobre como formar unha comunidade tech de mulleres.
+- [ ] 📍 Novembro, Pontevedra. BeautifulBees para falar no coliving sobre como formar unha comunidade tech de mulleres.
 
 # 📖 Navegando...
 
