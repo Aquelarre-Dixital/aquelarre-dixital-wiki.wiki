@@ -17,4 +17,4 @@ Eventos nos que nos gustaría ter presencia:
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Redes Sociais\| Redes-sociais]]| [[Índice\|Home]] | -|
+| [[Ligazóns, ferramentas e materiais\| Ligazóns,-ferramentas-e-materiais]]| [[Índice\|Home]] | -|
