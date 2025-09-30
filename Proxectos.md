@@ -1,8 +1,14 @@
 # Proxectos
 
+Aquí poremos onde estamos a organizar e como os proxectos abertos da comunidade. Non son pechados, se queres propor un usar telegram ou discord e creamos o repo mais o taboeiro :) 
+
+> [!WARNING]  
+> Os proxectos deben ter en conta sempre os [[nosos principios\|Quen-somos]]. 
+
+
 ## Bot telegram
 
-To-DO
+TO-DO, estaban metidas neste percal Diana e Icia.
 
 ## Web
 
