@@ -79,5 +79,5 @@ Moitas de nós temos experiencias, ideas ou coñecementos que queremos compartir
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Arte-e-identidade\|Arte-e-identidade]] | [[Índice\|Home]] | [[Mentoring\|Mentoring]]|
+| [[Redes sociais\|Redes-sociais]] | [[Índice\|Home]] | [[Mentoring\|Mentoring]]|
 
