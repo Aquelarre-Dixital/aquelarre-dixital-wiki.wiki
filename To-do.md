@@ -30,6 +30,7 @@ Proxectos entre nos, levalos mais a terra, revisa [Proxectos](./Proxectos) mais 
 Inclue talleres, charla, xornadas e outros
 
 As mais concretas estan en [Eventos](./Eventos) como nunha especie de ROADMAP.
+
 Pasate polo [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9/views/1) por se queres crear algun ou axudar nos xa existentes.
 
 
