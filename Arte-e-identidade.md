@@ -8,4 +8,4 @@ TODO, poremos por [repositorio da wiki](https://github.com/Aquelarre-Dixital/aqu
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Propósito, misión, visión e valores\|Quen-somos]] | [[Índice\|Home]] | [[Necesidades detectadas e como suplilas\|Necesidades]]|
+| [[Propósito, misión, visión e valores\|Quen-somos]] | [[Índice\|Home]] | [[Redes sociais\|Redes-sociais]]|
