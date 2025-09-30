@@ -1,13 +1,17 @@
 # Charlas, talleres e eventos
 
-Este documento quedara como unha especie de ROADMAP dos seguintes eventos. Os pasamos aqui cando xa teñen fecha, lugar, etc. Non estarán as reuniones mensuales dado o seu caracter privado e recurrente.
+Este documento quedara como unha especie de ROADMAP dos seguintes eventos. 
 
-Queres facer ti un evento? Ver cales se estan a organizar ou baixar a terra? Revisa o [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9). 
+Todos eventos propostos ven sexan charlas, xornadas ou talleres, están no [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9). Mais aquí aparecen aqueles que xa están ben plantexados e con data. Non estarán as reuniones mensuales, so se accede a elas polo Telegram. 
+
+⚠️ De ser de carácter privado aínda que si se anuncien aquí, non levarán lugar de realización, o lugar estará dispoñible no Telegram.
+
+Se queres propor ti algun evento, crea unha entrada no [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9): Nel tamen temos oportunidades de colaboración con outras comunidades.
 
 ## ROADMAP 2025-2026
 
 ### SanMain (2025-10-31)
-📍31 Outubro, pizzeria. Evento interno. Se queres ter acceso ten que ser a través do grupo.
+📍31 Outubro, pizzeria. Evento interno. Se queres ter acceso a apuntarte tes que estar no grupo de Telegram.
 
 Cena de SanMain conmemorando a temática do Aquelarre, o día venres 31.
 
