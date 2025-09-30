@@ -1,5 +1,7 @@
 # 🛡️ Código de Conduta de Aquelarre Dixital
 
+Este documento **non é pechado nin perfecto**. Está aberto a revisións e achegas, e pode evolucionar co tempo e coa experiencia da comunidade.
+
 **Táboa de contidos**
 
 - [🌿 Por que un código?](#-por-que-un-código)
@@ -7,7 +9,6 @@
 - [⚠️ Comportamentos que non toleramos](#️-comportamentos-que-non-toleramos)
 - [🧘‍♀️ En caso de conflito](#️-en-caso-de-conflito)
 - [🧙‍♀️ Espazos seguros, non neutros](#️-espazos-seguros-non-neutros)
-- [📣 Este código está vivo](#-este-código-está-vivo)
 - [📣 Código de conducta: De aquí non sae](#-codigo-de-conducta-de-aqui-non-sae)
 - [📣 Código de conducta: Ambiente turbio](#-codigo-de-conducta-ambiente-turbio)
 - [📖 Navegando...](#-navegando)
@@ -53,10 +54,6 @@ Non sempre saberemos como actuar, pero **queremos comprometernos a facelo desde 
 Aquelarre Dixital é un espazo **seguro pero non neutro**: posicionámonos claramente a favor do feminismo, da xustiza social, da tecnoloxía coidada e da transformación colectiva.
 
 Iso significa que **non todo cabe**, e que **priorizamos a protección das que máis o precisan por enriba do confort de quen perpetúa violencias**.
-
-## 📣 Este código está vivo
-
-Este documento **non é pechado nin perfecto**. Está aberto a revisións e achegas, e pode evolucionar co tempo e coa experiencia da comunidade.
 
 ## 📣 Codigo de conducta: De aqui non sae
 
