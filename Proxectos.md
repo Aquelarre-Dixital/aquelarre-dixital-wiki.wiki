@@ -6,7 +6,7 @@ To-DO
 
 ## Web
 
-To-Do
+[Taboeiro con tarefas da web](https://github.com/orgs/Aquelarre-Dixital/projects/5?pane=issue&itemId=131287954&issue=Aquelarre-Dixital%7Caquelarre-dixital-wiki%7C3) e o [repo](https://github.com/Aquelarre-Dixital/website).
 
 # 📖 Navegando...
 
