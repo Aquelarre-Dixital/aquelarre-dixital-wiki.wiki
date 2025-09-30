@@ -1,12 +1,14 @@
 # Redes sociais
 
-Queremos ter Linkedin Instagram. Actualmente estamos na creación do logo e o branding, chequea [Arte e identidade](./arte-e-identidade).
-
 As usamos do seguinte modo:
 - Discord (Foro)
 - Telegram canle (Difusión)
 - Telegram grupo (Charla)
 - Github (Info)
+
+Para que nos coñezan o resto:
+- LinkedIn
+- Instagram
 
 # 📖 Navegando...
 
