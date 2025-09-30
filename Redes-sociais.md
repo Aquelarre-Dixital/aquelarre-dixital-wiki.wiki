@@ -16,4 +16,4 @@ As usamos do seguinte modo:
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Ligazóns, ferramentas e materiais\| Ligazóns,-ferramentas-e-materiais]]| [[Índice\|Home]] | [[Comunidades afins\| Comunidades]]|
+| [[Ligazóns, ferramentas e materiais\| Ligazóns,-ferramentas-e-materiais]]| [[Índice\|Home]] | [[Necesidades detectadas e como suplilas\|Necesidades]]|
