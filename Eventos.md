@@ -1,8 +1,10 @@
 # Charlas, talleres e eventos
 
-Este documento quedara como unha especie de ROADMAP dos seguintes eventos e tamen dos pasados para poder ver a nosa traxectoria. A diferenza dos de [Pendentes](./TO.DO) estes xa teñen data e estan mais na terra.
+Este documento quedara como unha especie de ROADMAP dos seguintes eventos. Os pasamos aqui cando xa teñen fecha.
 
 Os nosos eventos internos creanse en [Luma](https://luma.com/user/usr-3LbcxQvbqRJE3ak).
+
+Queres facer ti un evento...? Revisa o [taboeiro](https://github.com/orgs/Aquelarre-Dixital/projects/9). 
 
 ## ROADMAP 2025-2026
 
