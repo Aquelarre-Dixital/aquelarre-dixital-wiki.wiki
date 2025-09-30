@@ -3,7 +3,7 @@
 As tarefas creanse dependo da temática taboeiro diferente:
 
 - [🔎 Visibilidade](#-visibilidade)
-- [Proxectos](#-proxectos)
+- [Proxectos](#proxectos)
 - [🌱 Mentoring](#-mentoring)
 - [🎤 Eventos](#-eventos)
 - [📅 Organización](#-organización)
