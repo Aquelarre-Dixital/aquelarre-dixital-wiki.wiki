@@ -2,7 +2,8 @@
 
 Necesitamos organizarnos dunha maneira que sexa conciliable e sostibilidade no tempo, polo que vamos ir repartindo as tarefas e o lugar (incluindo online) dos encontros co obxetivo de facilitar a participación de cada quen. 
 
-Os nosos eventos creanse en [Luma](https://luma.com/user/usr-3LbcxQvbqRJE3ak).
+
+Se queres saber que tarefas sairon da anterior reu: visita o [taboeiro organizacional](https://github.com/orgs/Aquelarre-Dixital/projects/4).
 
 ## 📆 Reunións
 
