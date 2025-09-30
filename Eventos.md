@@ -1,10 +1,17 @@
 # Charlas, talleres e eventos
 
-Este documento quedara como unha especie de ROADMAP dos seguintes eventos. 
+Benvida o noso ✨ROADMAP✨ dos seguintes eventos. 
 
-Todos eventos propostos ven sexan charlas, xornadas ou talleres, están no [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9). Mais aquí aparecen aqueles que xa están ben plantexados e con data. Non estarán as reuniones mensuales, so se accede a elas polo Telegram. 
+So encontraredes aquí os mais planificados con data e lugar, o resto podedes encontralos no [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9). 
 
-⚠️ De ser de carácter privado aínda que si se anuncien aquí, non levarán lugar de realización, o lugar estará dispoñible no Telegram.
+> [!WARNING]  
+> Os eventos (xornadas, talleres, charlas, etc) debe ter en conta sempre os [[nosos principios\|Quen-somos]]. 
+
+> [!WARNING]  
+> Non estarán polo seu caracter privado e recurrente as reunions mensuais. 
+
+> [!WARNING]  
+> De ser de carácter privado o evento, aínda que si se anuncien aquí, non levarán o lugar de realización, estará so dispoñible no Telegram.
 
 Se queres propor ti algun evento, crea unha entrada no [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9): Nel tamen temos oportunidades de colaboración con outras comunidades.
 
