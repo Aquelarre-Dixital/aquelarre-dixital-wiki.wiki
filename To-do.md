@@ -1,8 +1,6 @@
 # 📌 A facer
 
-Se te interesa facer algunha das aplazadas a diante! esto formase entre todas. Se xa se esta a realizar e queres colaborar, fala polo grupo de Telegram co resto de meigas para coordinarte :) Agradecemos toda ajuda 
-
-**📋 Táboa de contidos**
+As tarefas creanse dependo da temática taboeiro diferente:
 
 - [🔎 Visibilidade](#-visibilidade)
 - [Proxectos](#-proxectos)
@@ -12,28 +10,20 @@ Se te interesa facer algunha das aplazadas a diante! esto formase entre todas. S
 - [⚖️ Outras necesidades](#-outras-necesidades)
 - [🤝 Propostas con outras comunidades](#-propostas-con-outras-comunidades)
 
+Se te interesa facer algunha das que non estan colhidas a diante! esto formase entre todas. Se xa se esta a realizar e queres colaborar, fala polo grupo de Telegram co resto de meigas para coordinarte :) Agradecemos toda ajuda 
+
+
 ## 🔎 Visibilidade
 
-- [ ] Redes sociais: Crear logo e arte, concurso en telegram ata o 30/10/25
-
-_Aplazado..._
-- [ ] ... Ata ter logo, Redes sociais: Crear Linkedin e Instagram
-- Web
-  - [ ] Web de astro 
-  - [ ] Blog para non perder coñecemento en telegram 
-  - [ ] Dar visibilidade as integrantes da comunidade que queiran a través da páxina web.
+Pasate polo [taboeiro de visibilidade](https://github.com/orgs/Aquelarre-Dixital/projects/5/views/1) 
 
 ## 🌱 Mentoring
-- [ ] Organización do mentoring: Encargadas Estefania e Carol.
-  - [ ] A árbore de capacidades (skill tree)
-  - [ ] Incluir na arbore as competencias de que quiera ser mentor e mentorizado
-  - [ ] Listar as necesidades cubrimos en [Mentoring](./Mentoring).
+
+Pasate polo [taboeiro de mentoring](https://github.com/orgs/Aquelarre-Dixital/projects/6/views/1) 
 
 ## Proxectos
 
-_Aplazado..._
-  - Proxectos entre nos, levalos mais a terra, revisa [Proxectos](./Proxectos). 
-    - [ ] Proxecto: Facer bot para vincular con telegram discord e viceversa.
+Proxectos entre nos, levalos mais a terra, revisa [Proxectos](./Proxectos) mais os [taboeiros](https://github.com/orgs/Aquelarre-Dixital/projects) ou [repos](https://github.com/Aquelarre-Dixital) dos propios proxectos se existen.
 
 ## 🎤 Talleres e charlas
 
