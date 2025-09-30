@@ -16,6 +16,10 @@ Se queres propor ti algun evento, crea unha entrada no [taboeiro de eventos](htt
 Cena de SanMain conmemorando a temática do Aquelarre, o día venres 31.
 
 
+## Queres contribuir 
+
+Visita o [taboeiro de tarefas](https://github.com/orgs/Aquelarre-Dixital/projects/9).
+
 ## Feito
 
 - Taller uso de Discord, por Diana.
