@@ -6,7 +6,7 @@
 A lista de tarefas actualizarase directamente en [tarefas](./TO-DO).
 
 ## Terceira reunión
-**_📅 26/09/2025 · 📍 Coruña Espazo TEUs Azahar · 🤝🖥 Presencial e remoto_**
+**_📅 26/09/2025 · 📍 Coruña Espazo TEUs · 🤝🖥 Presencial e remoto_**
 
  📝 Notas tomadas por Estefania.
 
@@ -15,7 +15,7 @@ A lista de tarefas actualizarase directamente en [tarefas](./TO-DO).
 **Temas trados e onde consultalos:** TO-DO
 
 ## Segunda reunión
-**_📅 30/08/2025 · 📍 Coruña Espazo TEUs Azahar · 🤝🖥 Presencial e remoto_**
+**_📅 30/08/2025 · 📍 Coruña Espazo TEUs · 🤝🖥 Presencial e remoto_**
 
  📝 Notas tomadas por [Dafne](https://github.com/dafnenliste-ship-it).
 
