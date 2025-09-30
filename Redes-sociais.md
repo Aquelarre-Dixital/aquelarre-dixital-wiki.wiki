@@ -4,8 +4,9 @@ Queremos ter Linkedin Instagram. Actualmente estamos na creación do logo e o br
 
 As usamos do seguinte modo:
 - Discord (Foro)
-- Telegram (charla)
-- Github (info)
+- Telegram canle (Difusión)
+- Telegram grupo (Charla)
+- Github (Info)
 
 # 📖 Navegando...
 
@@ -16,4 +17,4 @@ As usamos do seguinte modo:
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Ligazóns, ferramentas e materiais\| Ligazóns,-ferramentas-e-materiais]]| [[Índice\|Home]] | [[Necesidades detectadas e como suplilas\|Necesidades]]|
+| [[Arte-e-identidade\|Arte-e-identidade]]| [[Índice\|Home]] | [[Necesidades detectadas e como suplilas\|Necesidades]]|
