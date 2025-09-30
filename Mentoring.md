@@ -14,6 +14,11 @@
   - Temos que facer perfiles de competencias de que quiera ser mentor e mentorizado (crear formulario).
 - Queremos que incluía axuda na búsqueda de empleo (incluido facer o CV)
 
+## Queres contribuir 
+
+Visita as [taboeiro de tarefas](https://github.com/orgs/Aquelarre-Dixital/projects/6).
+
+
 # 📖 Navegando...
 
 > POR QUE CANDO UNHA MULLER É SEGURA DE SÍ MESMA E PODEROSA, CHÁMANLLE BRUXA?
