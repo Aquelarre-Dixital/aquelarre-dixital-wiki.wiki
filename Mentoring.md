@@ -16,7 +16,7 @@
 
 ## Queres contribuir 
 
-Visita as [taboeiro de tarefas](https://github.com/orgs/Aquelarre-Dixital/projects/6).
+Visita o [taboeiro de tarefas](https://github.com/orgs/Aquelarre-Dixital/projects/6).
 
 
 # 📖 Navegando...
