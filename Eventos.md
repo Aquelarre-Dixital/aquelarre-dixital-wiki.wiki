@@ -1,41 +1,15 @@
 # Charlas, talleres e eventos
 
-Este documento quedara como unha especie de ROADMAP dos seguintes eventos. Os pasamos aqui cando xa teñen fecha.
+Este documento quedara como unha especie de ROADMAP dos seguintes eventos. Os pasamos aqui cando xa teñen fecha, lugar, etc. Non estarán as reuniones mensuales dado o seu caracter privado e recurrente.
 
-Os nosos eventos internos creanse en [Luma](https://luma.com/user/usr-3LbcxQvbqRJE3ak).
-
-Queres facer ti un evento...? Revisa o [taboeiro](https://github.com/orgs/Aquelarre-Dixital/projects/9). 
+Queres facer ti un evento? Ver cales se estan a organizar ou baixar a terra? Revisa o [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9). 
 
 ## ROADMAP 2025-2026
 
-### Charla sobre Empoderamento (A determinar)
-📍 X Outubro
-Ponente: X
-
-<Engadir descripción>
-
 ### SanMain (2025-10-31)
-📍31 Outubro, buscar local en A Coruña. Evento interno.
+📍31 Outubro, pizzeria. Evento interno. Se queres ter acceso ten que ser a través do grupo.
 
 Cena de SanMain conmemorando a temática do Aquelarre, o día venres 31.
-
-### Falar en público (Engadir data)
-📍X Novembro, buscar local. 
-Ponente: Carol. 
-
-Aberto a todo o mundo. Queres saber como falar en público? E algo que che aterra? Non te perdas esta charla. É de caracter interactiva e práctica.  
-
-### Que esperar como developer de traballar cunha consultara de data (Engadir data)
-📍1semana Decemebro, buscar local. 
-Ponente: Pilar. 
-
-<Engadir descripción>
-
-### Saude mental e desenvolvemento (Engadir data)
-📍Ultima semana Xaneiro, buscar local. 
-Ponente: Icia. 
-
-<Engadir descripción>
 
 
 ## Feito
