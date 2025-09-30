@@ -26,4 +26,4 @@ _Pensar se ser unha asociacion axudarianos en conseguir un espazo_
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Codigo de Conducta\| Codigo-de-conduta]]| [[Índice\|Home]] | [[Redes Sociais\| Redes-sociais]]|
+| [[Codigo de Conducta\| Codigo-de-conduta]]| [[Índice\|Home]] | [[Comunidades\| Comunidades]]|
