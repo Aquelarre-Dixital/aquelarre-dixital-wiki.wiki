@@ -1,4 +1,6 @@
-TODO, poremos por [repositorio da wiki](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki) todos os recursos e arte oficial do Aquelarre :) 
+# Arte
+
+Podedes encontrar os recursos visuais e a nosa arte (logo, pegatas, etc) na seguinte [ligazón](https://github.com/Aquelarre-Dixital/aquelarre-dixital-wiki/tree/main/arte).
 
 # 📖 Navegando...
 
