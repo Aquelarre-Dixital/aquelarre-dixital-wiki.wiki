@@ -1,6 +1,4 @@
-# 🌒 Aquelarre Dixital · Wiki Índice
-
-## 📚 Índice de contidos
+# 🌒 Aquelarre Dixital · 📚 Índice de contidos
 
 ### 🧭 Identidade e valores
 - [Propósito, misión, visión e valores](./Quen-somos)
