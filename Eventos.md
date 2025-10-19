@@ -11,7 +11,7 @@ So encontraredes aquí os mais planificados con data e lugar, o resto podedes en
 > Non estarán polo seu caracter privado e recurrente as reunions mensuais. 
 
 > [!WARNING]  
-> De ser de carácter privado o evento, aínda que si se anuncien aquí, non levarán o lugar de realización, estará so dispoñible no Telegram.
+> De ser de carácter exclusivo o evento (so para mulleres por exemplo), aínda que si se anuncien aquí non levarán o lugar de realización, o cal estará so dispoñible no Telegram.
 
 Se queres propor ti algun evento, crea unha entrada no [taboeiro de eventos](https://github.com/orgs/Aquelarre-Dixital/projects/9): Nel tamen temos oportunidades de colaboración con outras comunidades.
 
