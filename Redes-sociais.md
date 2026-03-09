@@ -1,13 +1,13 @@
 # Redes sociais
 
 As usamos do seguinte modo:
-- Discord (Foro)
-- Telegram canle (Difusión)
-- Telegram grupo (Charla)
-- Github (Info)
+- [Telegram grupo (Charla)](https://forms.gle/Pth3gUfRhbrzsVYf7)
+- Telegram canle (Difusión), accesible desde o grupo de telegram.
+- [Discord (Foro)](https://discord.gg/tzXRcgVvNp)
+- Github (Info e organización de tarefas), acceso libre
 
 Para que nos coñezan o resto:
-- LinkedIn
+- [LinkedIn](https://www.linkedin.com/company/aquelarre-dixital/)
 - Instagram
 
 # 📖 Navegando...
