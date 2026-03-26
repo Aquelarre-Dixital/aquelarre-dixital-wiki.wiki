@@ -5,6 +5,22 @@
 
 A lista de tarefas actualizarase directamente en [tarefas](./TO-DO).
 
+## Cuarta reunión
+**_📅 09/03/2025 · 📍 TBD · 🤝🖥 Presencial e remoto_**
+📝 Notas tomadas por [Icia](https://github.com/IciaCarroBarallobre) · Compartidas por [Milky](https://github.com/MilkyRaven).
+
+**Axenda**: Retomar o contacto, falar sobre os grupos de traballo
+
+**Temas tratados:**
+- Espazos dixitais: Discord é máis útil para info importante e debates longos; Telegram para o día a día.
+- Espazo DEUS: Próxima charla en abril?. Pendente de concretar.
+- Para quen é o Aquelarre? Apuntamos este tema como algo sobre o que profundar nun debate futuro. De momento, o formulario de entrada segue sendo a nosa ferramenta para garantir que o espazo sexa seguro.
+- Organización e conciliación: Ichi e Carolina van compartir recursos.
+- A Lareira: Novidades de Andrea. Carol propón guión para as dúas audiencias. Icia lémbranos o noso taboleiro en GitHub Projects para centralizar tarefas.
+- Grupos de traballo: Sen incorporacións novas. Esperamos que o Discord axude.
+- Mentorias: Recoñecemos as dificultades. Tema aberto por agora.
+- Animal Crossing 🦉: Falouse da presión de que todo teña que ser produtivo. Defendemos o traballo reprodutivo e de cohesión: o xogar xuntas, o estar sen obxectivo concreto. Por iso propuxemos un grupo de Animal Crossing no Discord.
+
 ## Terceira reunión
 **_📅 26/09/2025 · 📍 Coruña Espazo TEUs · 🤝🖥 Presencial e remoto_**
 
