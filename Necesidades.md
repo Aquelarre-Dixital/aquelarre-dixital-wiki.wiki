@@ -78,5 +78,5 @@ Moitas de nós temos experiencias, ideas ou coñecementos que queremos compartir
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Redes sociais\|Redes-sociais]] | [[Índice\|Home]] | [[Guia-Busqueda-Emprego\|Guia-Busqueda-Emprego]]|
+| [[Redes sociais\|Redes-sociais]] | [[Índice\|Home]] | [[Guia Busqueda Emprego\|Guia-Busqueda-Emprego]]|
 
