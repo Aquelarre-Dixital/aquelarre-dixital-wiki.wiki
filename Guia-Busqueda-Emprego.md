@@ -44,6 +44,9 @@ Non tes porqué limitarte ás ofertas publicadas. Pode ser útil identificar emp
 
 Pregunta tamén a amizades, compañeiras e contactos por empresas con boas condicións ou por posibles referencias. Participar en comunidades, eventos e charlas tamén pode abrir conversas e oportunidades que non aparecen nos portais.
 
+<img width="176" height="100" alt="100" src="https://github.com/user-attachments/assets/269559e9-e0f6-49bf-9304-e0e32c4b2504" />
+
+
 ## Prepara a túa candidatura 
 
 O CV non ten por que ser unha lista completa de todo o que fixeches. É preferible **adaptalo á posición** e destacar as competencias e experiencias que encaixan coa oferta, evitando que sexa mooooi longo.
