@@ -1,6 +1,7 @@
 # 🔍 Necesidades detectadas
 
-Esta lista de necesidades non é estática, sempre poden xurdir necesidades novas. Se tes algunha que non se contemple propona nas reuniones ou nalgunha das canles de comunicación, estaremos encantadas de escoitalas. Aquí explicanse a grandes rasgos, podes ver como as vamos a cubrir cotilleando o resto da wiki 💬
+> [!NOTE] 
+> Esta lista de necesidades non é estática, sempre poden xurdir necesidades novas. Se tes algunha que non se contemple aquí, propona nas reuniones ou nalgunha das canles de comunicación, estaremos encantadas de escoitalas e incluílas. O como suplilas debe ter en conta sempre os [[nosos principios\|Quen-somos]]. 
 
 **Táboa de contidos**
 
@@ -9,9 +10,6 @@ Esta lista de necesidades non é estática, sempre poden xurdir necesidades nova
 - [📚 Formación](#-Formación) 
 - [🧠 Saúde mental](#-Saúde-mental) 
 - [🎤 Visibilización acompañada](#-Visibilización-acompañada) 
-
-> [!WARNING]  
-> O como suplilas debe ter en conta sempre os [[nosos principios\|Quen-somos]]. Exemplo, de buscar formadoras, na medida do posibel formadoras mulleres.
 
 ## 🤝 Mentoría 
 
@@ -31,6 +29,7 @@ O individualismo, o tabú e a falta de transparencia de algunhas empresas fai di
 
 💡**Como nos gustaría suplila?**
 
+- [Guía na búsqueda de emprego](./Guia-Busqueda-Emprego), creada a partir do coñecemento colectivo.
 - A través de 👥 [Xornadas, talleres e charlas](./Eventos) con mulleres que teñan bagaxe no tema.
 - No caso de encontrar material interesante porase en [Ligazóns, ferramentas e materiais](./Ligazóns,-ferramentas-e-materiais).
 
