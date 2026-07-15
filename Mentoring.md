@@ -28,4 +28,4 @@ Visita o [taboeiro de tarefas](https://github.com/orgs/Aquelarre-Dixital/project
 
 | ⬅️ Anterior | 🏠 Índice | Next ➡️        |
 | ----------- | -------- | -------------- |
-| [[Necesidades e como suplilas\| Necesidades]] | [[Índice\|Home]] | [[Eventos, talleres e charlas\|Eventos]]|
+| [[Guia Busqueda Emprego\|Guia-Busqueda-Emprego]]|  [[Índice\|Home]] | [[Eventos, talleres e charlas\|Eventos]]|
