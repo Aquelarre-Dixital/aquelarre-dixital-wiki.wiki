@@ -7,6 +7,7 @@
 
 ### 🔄 Necesidades e obxectivos
 - [Necesidades detectadas e como suplilas](./Necesidades)
+- [Guia búsqueda de emprego ](./Guia-Busqueda-Emprego)
 
 Parte de como suplilas:
 - [Mentoring](./Mentoring)
