@@ -8,7 +8,6 @@ Esta guía reúne recursos, aprendizaxes e recomendacións compartidas pola comu
 
 É un punto de partida xeral: cada traxectoria e búsqueda son diferentes, así que, se precisas recomendacións máis persoais, invitámosche a preguntar por calquera das canles de comunicación do Aquelarre. Entre todas botámosche unha man. 💜
 
-
 **Táboa de contidos**
 
 - [Onde buscar](#onde-buscar): Dende plataformas privadas, portas públicos, candidaturas espontáneas ata referencias.
@@ -17,6 +16,8 @@ Esta guía reúne recursos, aprendizaxes e recomendacións compartidas pola comu
 - [Os rexeitamentos](#os-rexeitamentos)
 
 ## Onde buscar
+
+<img width="500" height="375" alt="giphy-1" src="https://github.com/user-attachments/assets/fffa5266-9e1b-4421-a3a8-dc9e5de25632" />
 
 Existen opcións mais alá de Linkedin, dende canles de Telegram, boletíns informativos, comunidades como grupos de slack, plataformas de contratación inversa ata portais de emprego públicos. 
 
@@ -94,7 +95,11 @@ Con todo, os rexeitamentos forman parte habitual da busca de emprego. Un consell
 
 Ás veces non recibirás resposta, e iso tamén fala da forma de actuar da empresa, non do teu valor profesional. 
 
+<img width="200" height="200" alt="200w-3" src="https://github.com/user-attachments/assets/2e8fa24a-1c62-4cf1-9c44-ec99a82e7db9" />
+
 Intenta aprender de cada proceso, sen converter un “non” nunha medida da túa valía. Cada candidatura, entrevista e conversa pode achegarte un pouco máis á oportunidade que buscas.
+
+<img width="200" height="200" alt="200w-1" src="https://github.com/user-attachments/assets/9f856feb-4c11-4747-89eb-d63e71f3d094" />
 
 # 📖 Navegando...
 
