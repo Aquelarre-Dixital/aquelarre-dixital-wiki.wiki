@@ -13,7 +13,7 @@ Aquí atoparás todo o que imos construíndo de forma aberta e viva:
 
 ### 🔄 Necesidades e obxectivos
 - [Necesidades detectadas e como suplilas](./Necesidades)
-- [Necesidades detectadas e como suplilas](./Guia-Busqueda-Emprego)
+- [Guia búsqueda de emprego](./Guia-Busqueda-Emprego)
 
 Parte de como suplilas:
 - [Mentoring](./Mentoring)
