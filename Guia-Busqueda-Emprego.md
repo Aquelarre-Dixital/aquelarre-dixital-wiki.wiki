@@ -29,6 +29,7 @@ Aquí deixámosvos algunhas opcións:
 - Manfred, canle de Telegram: Compártense ofertas a diario.
 - [JobFluent](https://www.jobfluent.com): plataforma de emprego tecnolóxico.
 - [Upmeup](https://upmeup.io/): Ofertas da ESS (economía social e solidaria).
+- [Malt](https://www.malt.com/): Freelancers, autónomos.
 
 ### Portais públicos
 
